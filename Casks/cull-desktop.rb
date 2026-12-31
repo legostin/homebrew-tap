@@ -1,6 +1,6 @@
 cask "cull-desktop" do
-  version "0.3.0"
-  sha256 "e3583a564280f2325e28060bf3878aab27a006f098d9a47d1e09b92163a31712"
+  version "0.3.1"
+  sha256 "5aeec2000a2d1f25e66d1885b41ba3960376983d47489ffa194da4b515dc0073"
 
   url "https://github.com/legostin/cull-desktop/releases/download/v#{version}/Cull-Desktop_#{version}_aarch64.dmg",
       verified: "github.com/legostin/cull-desktop/"
